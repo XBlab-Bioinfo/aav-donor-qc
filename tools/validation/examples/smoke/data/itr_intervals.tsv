@@ -1,0 +1,7 @@
+sample_id	molecule_id	side	itr_length	covered_bases
+control	clone_dual	L	145	145
+control	clone_dual	R	145	140
+sgITR	clone_single	L	145	80
+sgITR	clone_single	R	145	0
+sgITR	clone_no	L	145	10
+sgITR	clone_no	R	145	0

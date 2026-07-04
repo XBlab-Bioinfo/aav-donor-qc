@@ -1,0 +1,75 @@
+﻿relative_path	file_type	source	role	manuscript_default	notes
+CHANGELOG.md	md	new_packaging_file	top-level release documentation	no	packaging-only documentation
+docs/DATA_AVAILABILITY.md	md	new_packaging_file	release documentation	no	states external source-data and references are not included
+docs/FROZEN_ANALYSIS_STATEMENT.md	md	new_packaging_file	release documentation	no	packaging-only documentation
+docs/KNOWN_LIMITATIONS.md	md	new_packaging_file	release documentation	no	packaging-only documentation
+docs/MANUSCRIPT_METHOD_MAPPING.md	md	new_packaging_file	release documentation	no	packaging-only documentation
+docs/RELEASE_READINESS.md	md	new_packaging_file	release documentation	no	packaging-only documentation
+docs/REPRODUCIBILITY.md	md	new_packaging_file	release documentation	no	packaging-only documentation
+docs/STUDENT_TESTING_GUIDE.md	md	new_packaging_file	release documentation	no	packaging-only documentation
+experimental/cleanroom_validation/configs/defaults.json	json	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/examples/smoke/data/alignment_blocks.tsv	tsv	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/examples/smoke/data/itr_intervals.tsv	tsv	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/examples/smoke/data/typeabc_events.tsv	tsv	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/examples/smoke/data/typec_sequences.tsv	tsv	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/examples/smoke/manifest.tsv	tsv	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/examples/smoke/refs/donor_noitr_toy2kb.fasta	fasta	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/examples/smoke/refs/ref_itr_direct.fasta	fasta	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/examples/smoke/refs/source_panel.fasta	fasta	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/pyproject.toml	toml	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/README.md	md	new_packaging_file	experimental directory warning	no	states not manuscript workflow
+experimental/cleanroom_validation/README.original_v0.2.0.md	md	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/__init__.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/cli.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/compare.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/config.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/converters.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/io.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/itr.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/qc.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/source_audit.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/structural.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/src/aavdonorqc/typeabc.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/tests/test_cli.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/tests/test_converters.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/tests/test_itr.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/tests/test_source_audit.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/tests/test_structural.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/tests/test_typeabc.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+experimental/cleanroom_validation/tests/test_v02_fixes.py	py	v0.2.0_experimental	cleaned post-freeze implementation	no	not manuscript default
+LICENSE	text	v0.2.0_release_support	license file from coauthor package	no	manual scope review recommended
+manuscript_analysis.zip	zip	manuscript_analysis_archive	authoritative uploaded manuscript analysis archive	yes	do not modify
+manuscript_analysis/packages_archive/publication_freeze_tables_20260620.zip	zip	manuscript_analysis_archive	archived manuscript workflow package	yes	matches uploaded manuscript_analysis.zip; do not modify
+manuscript_analysis/packages_archive/typeabc_input_profile_20260619_intrablock_independent_A2_1_gapfix_blocktopologyfix.zip	zip	manuscript_analysis_archive	archived manuscript workflow package	yes	matches uploaded manuscript_analysis.zip; do not modify
+manuscript_analysis/packages_archive/typeabc_INPUT_TypeC_ITRgap_posthoc_20260623.zip	zip	manuscript_analysis_archive	archived manuscript workflow package	yes	matches uploaded manuscript_analysis.zip; do not modify
+manuscript_analysis/packages_archive/typeabc_TypeABC_independent_A2_1_blocktopology_rescue_ITRgapfix_final_20260623.zip	zip	manuscript_analysis_archive	archived manuscript workflow package	yes	matches uploaded manuscript_analysis.zip; do not modify
+manuscript_analysis/packages_archive/typeabc_v2_FINAL_full_from_fastq_independent_A2_1_blocktopologyfix_readcap_20260620.zip	zip	manuscript_analysis_archive	archived manuscript workflow package	yes	matches uploaded manuscript_analysis.zip; do not modify
+manuscript_analysis/packages_archive/typeC_source_audit_20260622_V4gapcoordsfix_20260623.zip	zip	manuscript_analysis_archive	archived manuscript workflow package	yes	matches uploaded manuscript_analysis.zip; do not modify
+manuscript_analysis/README.md	md	manuscript_analysis_archive	expanded browsable copy of manuscript archive	yes	expanded from authoritative archive
+manuscript_analysis/RELEASE_CHECKLIST_20260624.md	md	manuscript_analysis_archive	expanded browsable copy of manuscript archive	yes	expanded from authoritative archive
+manuscript_analysis/VERSION_MAP.md	md	manuscript_analysis_archive	expanded browsable copy of manuscript archive	yes	expanded from authoritative archive
+README.md	md	new_packaging_file	top-level release documentation	no	packaging-only documentation
+RELEASE_NOTES.md	md	new_packaging_file	top-level release documentation	no	packaging-only documentation
+tools/validation/examples/smoke/data/alignment_blocks.tsv	tsv	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/examples/smoke/data/itr_intervals.tsv	tsv	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/examples/smoke/data/typeabc_events.tsv	tsv	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/examples/smoke/data/typec_sequences.tsv	tsv	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/examples/smoke/manifest.tsv	tsv	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/examples/smoke/refs/donor_noitr_toy2kb.fasta	fasta	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/examples/smoke/refs/ref_itr_direct.fasta	fasta	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/examples/smoke/refs/source_panel.fasta	fasta	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/pyproject.toml	toml	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/README.md	md	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/src/aavdonorqc/__init__.py	py	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/src/aavdonorqc/cli.py	py	new_packaging_file	restricted validation CLI	no	biological classifier commands removed
+tools/validation/src/aavdonorqc/compare.py	py	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/src/aavdonorqc/config.py	py	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/src/aavdonorqc/io.py	py	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/src/aavdonorqc/qc.py	py	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/tests/test_compare.py	py	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+tools/validation/tests/test_qc.py	py	v0.2.0_release_support	release-support validation utility	no	not manuscript default
+workflows/check_package_integrity.sh	sh	new_packaging_file	release-support workflow	no	does not run real data
+workflows/compare_freeze_template.sh	sh	new_packaging_file	release-support workflow	no	does not run real data
+workflows/run_smoke_test.sh	sh	new_packaging_file	release-support workflow	no	does not run real data
+PACKAGE_MANIFEST.tsv	tsv	new_packaging_file	package file manifest	no	generated during packaging; excludes cache artifacts
+SHA256SUMS.txt	txt	new_packaging_file	release checksum manifest	no	generated after PACKAGE_MANIFEST; excludes itself from checksum list

@@ -1,0 +1,13 @@
+sample_id	query_id	vector_id	query_length	donor_length	q_start	q_end	r_start	r_end	strand	aln_len	pident
+smoke_input	read_full	toy2kb	1000	1000	1	1000	1	1000	+	1000	99.5
+smoke_input	read_internal	toy2kb	700	1000	1	601	100	700	+	601	98.8
+smoke_input	read_concat	toy2kb	1800	1000	1	950	1	950	+	950	99.0
+smoke_input	read_concat	toy2kb	1800	1000	951	1800	1	850	+	850	98.5
+smoke_input	read_snapback	toy2kb	1200	1000	1	600	1	600	+	600	98.0
+smoke_input	read_snapback	toy2kb	1200	1000	601	1200	200	800	-	600	98.0
+smoke_input	read_other	toy2kb	1000	1000	1	101	50	150	+	101	97.0
+smoke_input	read_other	toy2kb	1000	1000	700	800	800	900	+	101	97.0
+smoke_output	clone_full	toy2kb	1000	1000	1	990	1	990	+	990	99.2
+smoke_output	clone_trunc	toy2kb	650	1000	1	550	250	800	+	550	98.7
+smoke_output	clone_concat	toy2kb	1900	1000	1	980	1	980	+	980	99.0
+smoke_output	clone_concat	toy2kb	1900	1000	981	1900	1	920	+	920	99.0

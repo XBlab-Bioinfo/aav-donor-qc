@@ -1,0 +1,7 @@
+event_id	sample_id	molecule_id	is_concatemer_like	support_reads	left_anchor_bp	right_anchor_bp	query_gap_bp	itr_explainable_bp	left_itr_bridge_bp	right_itr_bridge_bp	orientation_code	same_read_reversal	source_annotation
+ev_typeA	smoke_output	clone_A	true	6	120	130	5	0	0	0	TH	false	NA
+ev_typeB	smoke_output	clone_B	true	8	150	160	60	60	30	30	TH	false	NA
+ev_typeC	smoke_input	read_C	true	10	180	180	140	40	20	20	HT	false	backbone-associated
+ev_lowSupport	smoke_input	read_low	true	2	120	120	10	0	0	0	TH	false	NA
+ev_notapp	smoke_input	read_not	false	10	120	120	10	0	0	0	TH	false	NA
+ev_reversal	smoke_input	read_rev	true	10	120	120	80	80	40	40	HH	true	NA

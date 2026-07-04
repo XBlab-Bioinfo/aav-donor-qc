@@ -1,0 +1,3 @@
+sample_id	sample_type	vector_id	blocks	events	itr_intervals
+smoke_input	packaged_input	toy2kb	data/alignment_blocks.tsv	data/typeabc_events.tsv	data/itr_intervals.tsv
+smoke_output	output_clone	toy2kb	data/alignment_blocks.tsv	data/typeabc_events.tsv	data/itr_intervals.tsv
